@@ -1,7 +1,7 @@
 # 🏭 East Model Toy Corporation
 
 > 找到你要的工具，避免重複造輪子。  
-> 更新時間：2026-11-29 08:10 UTC（每日自動同步）  
+> 更新時間：2026-11-30 09:18 UTC（每日自動同步）  
 > 📚 [完整知識庫 →](https://github.com/east-model-toy-corporation/p000-Automation-Intelligence-Bureau)
 
 ---
@@ -98,7 +98,7 @@
 
 | REPO | 最後推送 |
 |------|----------|
-| [.github](https://github.com/east-model-toy-corporation/.github) | 2026-11-28 |
+| [.github](https://github.com/east-model-toy-corporation/.github) | 2026-11-29 |
 | [91appmenber](https://github.com/east-model-toy-corporation/91appmenber) | 2026-04-20 |
 | [Order-Cancellation](https://github.com/east-model-toy-corporation/Order-Cancellation) | 2026-11-19 |
 | [Order-Database-91APP](https://github.com/east-model-toy-corporation/Order-Database-91APP) | 2026-11-20 |
@@ -116,11 +116,11 @@
 | [c07-Member-Migration-to-APP](https://github.com/east-model-toy-corporation/c07-Member-Migration-to-APP) | 2026-11-24 |
 | [database-elt](https://github.com/east-model-toy-corporation/database-elt) | 2026-10-22 |
 | [ec-data-ssot](https://github.com/east-model-toy-corporation/ec-data-ssot) | 2026-04-27 |
-| [ehobby-odoo-19](https://github.com/east-model-toy-corporation/ehobby-odoo-19) | 2026-11-26 |
+| [ehobby-odoo-19](https://github.com/east-model-toy-corporation/ehobby-odoo-19) | 2026-11-30 |
 | [ehobby-oms](https://github.com/east-model-toy-corporation/ehobby-oms) | 2026-08-17 |
-| [ehobby-wms-3pl](https://github.com/east-model-toy-corporation/ehobby-wms-3pl) | 2026-11-26 |
+| [ehobby-wms-3pl](https://github.com/east-model-toy-corporation/ehobby-wms-3pl) | 2026-11-30 |
 | [inventory-scan](https://github.com/east-model-toy-corporation/inventory-scan) | 2026-11-28 |
 | [line-Information-transformation-engine](https://github.com/east-model-toy-corporation/line-Information-transformation-engine) | 2026-04-14 |
-| [m01-91APP-Personalized-Push](https://github.com/east-model-toy-corporation/m01-91APP-Personalized-Push) | 2026-11-26 |
+| [m01-91APP-Personalized-Push](https://github.com/east-model-toy-corporation/m01-91APP-Personalized-Push) | 2026-11-30 |
 | [store-order-consent](https://github.com/east-model-toy-corporation/store-order-consent) | 2026-06-04 |
 | [vendor_order_parser](https://github.com/east-model-toy-corporation/vendor_order_parser) | 2026-11-26 |
